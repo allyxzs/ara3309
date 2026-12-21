@@ -1,0 +1,10 @@
+name: ara3309
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fibonacci & Golden Ratio Study Coach — plans a friendly study routine for golden ratio: sessions, exercises, review and streak goal (ARA 3309, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3309:
+    main: src/main.cr
